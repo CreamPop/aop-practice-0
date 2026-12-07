@@ -18,7 +18,7 @@
 ### Версія Python та Git
 ```text
 $ python3 --version
-Python 3.9.6
+Python 3.15.0
 
 $ git --version
 git version 2.39.5 (Apple Git-154)
